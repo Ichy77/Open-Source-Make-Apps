@@ -1,1 +1,5 @@
 .secrets
+# macOS
+.DS_Store
+._*
+__MACOSX/
